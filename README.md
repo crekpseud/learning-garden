@@ -53,3 +53,4 @@ Do not rely on branches, frontmatter, or `.gitignore` as the privacy boundary. K
 - reading ledgers and personal context
 - work material or restricted knowledge
 - personal logs and unfinished drafts
+

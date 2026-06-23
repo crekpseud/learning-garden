@@ -19,3 +19,5 @@ For a new NotebookLM packet, prepare three copyable texts:
 - `vault-context-slice`
 - `prompt`
 
+See [[learning/examples/notebooklm-copy-text/README|NotebookLM Copy-Text Example]] for a public-safe synthetic setup.
+

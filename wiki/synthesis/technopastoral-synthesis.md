@@ -20,7 +20,7 @@ This strengthens the existing [[wiki/concepts/digital-garden]] concept by emphas
 
 For this vault, the garden/stream distinction clarifies why `log.md` and Git should not become the primary reading interface. Process history can remain chronological and append-only, but trusted knowledge should be navigated through concepts, maps, links, and synthesis notes.
 
-This also clarifies the role of AI. AI can help score, cluster, weed, and summarize raw captures, but the human remains responsible for deciding what grows into trusted knowledge. If AI takes over too much of the creative grafting, the garden risks losing its personal shape.
+This also clarifies the role of AI. AI can help score, cluster, weed, and summarize raw captures, but the human remains responsible for deciding what grows into trusted knowledge. If AI takes over too much of the creative grafting, the garden risks losing its local shape.
 
 ## Key Ideas
 
@@ -49,4 +49,5 @@ This also clarifies the role of AI. AI can help score, cluster, weed, and summar
 ## Sources
 
 - [[raw/sources/digital-garden-ethos]]
+
 

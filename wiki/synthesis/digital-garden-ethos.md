@@ -17,14 +17,14 @@ The digital garden ethos complements the [[wiki/synthesis/llm-wiki-pattern|LLM W
 
 ## Why It Matters
 
-This article gives our vault a stronger human-facing design language. The learning pipeline should not merely compile summaries into a wiki; it should grow a navigable personal knowledge space where ideas can be immature, connected, revised, and owned.
+This article gives the seed a stronger human-facing design language. The learning pipeline should not merely compile summaries into a wiki; it should grow a navigable personal knowledge space where ideas can be immature, connected, revised, and owned.
 
-The user's reflection adds an important constraint: gardening metaphors should make the system quieter, more playful, and more livable, not more ritualistic. Seedlings, budding notes, pruning, evergreen notes, mycelium, rhizomes, and emojis may become useful expressive tools, but only if they reduce friction and preserve curiosity.
+The gardening metaphor also adds an important constraint: garden language should make the system quieter, more playful, and more livable, not more ritualistic. Seedlings, budding notes, pruning, evergreen notes, mycelium, rhizomes, and expressive symbols may become useful tools only if they reduce friction and preserve curiosity.
 
-The garden metaphor becomes more concrete through [[wiki/concepts/evergreen-note|Evergreen Note]] practice. Writing notes in one's own words is not merely capture; it is a form of tending that strengthens memory and understanding through the generation effect.
+The garden metaphor becomes more concrete through [[wiki/concepts/evergreen-note|Evergreen Note]] practice. Writing notes in the gardener's own words is not merely capture; it is a form of tending that strengthens memory and understanding through the generation effect.
 
 
-For this project, the strongest alignment is with four existing protocol principles:
+For this public seed, the strongest alignment is with four existing protocol principles:
 
 - Markdown is the durable surface of the system.
 - Notes should grow through small, repeated touches rather than one-time publication.
@@ -38,7 +38,7 @@ For this project, the strongest alignment is with four existing protocol princip
 - Dense links let a reader or learner enter from many points and follow trails through related material.
 - A garden is never fully finished; it should support revision, expansion, clarification, and pruning.
 - Imperfect notes need visible status or epistemic metadata so readers know how mature the thinking is.
-- A garden should reflect personal context and structure, not force all knowledge into a generic template.
+- A garden should reflect local context and structure, not force all knowledge into a generic template.
 - Independent ownership matters because personal knowledge should survive platform changes.
 - Playfulness is part of the learning substrate, not just interface decoration.
 - The knowledge engineer can be understood as a gardener: someone who shapes conditions for growth instead of imposing a rigid hierarchy.
@@ -57,15 +57,16 @@ For this project, the strongest alignment is with four existing protocol princip
 
 ## Questions
 
-- Should this vault track note maturity with statuses such as seedling, budding, and evergreen, or would that add too much ritual?
+- Should a garden track note maturity with statuses such as seedling, budding, and evergreen, or would that add too much ritual?
 - Should `index.md` become a map of content with multiple entry points instead of a simple catalog?
 - Which graph-shaping links should be maintained manually, and which can agents suggest automatically?
 - Should learning packets eventually become visible "garden beds" that remain linked after promotion?
-- How can emojis be used as expressive metadata without making the protocol gimmicky or hard to parse?
+- How can expressive symbols be used as metadata without making the protocol gimmicky or hard to parse?
 - How can the protocol preserve play and quiet practice while still supporting automation?
 
 ## Sources
 
 - [[raw/sources/digital-garden-ethos]]
 - https://maggieappleton.com/garden-history
+
 

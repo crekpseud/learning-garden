@@ -9,6 +9,9 @@ Public seed index for the Markdown learning garden.
 - [[CONTEXT]] - Domain language for the learning protocol.
 - [[schema/README|Protocol Schema]] - Rules, templates, prompts, and validation conventions.
 - [[docs/adr/README|Decision Log]] - Architectural decisions that shape the protocol.
+- [[log|Log]] - Append-only local process history scaffold.
+- [[docs/context/project-idea|Project Idea]] - Public overview of the learning garden vision.
+- [[docs/research/research-notes|Research Notes]] - Public-safe research notes for the seed.
 
 ## Starter Wiki
 
@@ -33,9 +36,12 @@ Public seed index for the Markdown learning garden.
 
 - [[learning/examples/README|Synthetic Examples]] - Public-safe examples that demonstrate the protocol without carrying private learning history.
 - [[learning/examples/digital-garden-seed/packet|Digital Garden Seed Example]] - A minimal synthetic packet.
+- [[learning/examples/notebooklm-copy-text/README|NotebookLM Copy-Text Example]] - Synthetic three-text setup for NotebookLM packet exports.
 
 ## Source Records
 
 - [[raw/sources/llm-wiki-pattern|LLM Wiki Pattern Source]]
 - [[raw/sources/digital-garden-ethos|A Brief History & Ethos of the Digital Garden]]
+- [[raw/assets/README|Raw Assets]]
+
 

@@ -14,7 +14,7 @@ aliases:
 
 [[wiki/concepts/evergreen-note|Evergreen notes]] frame note-taking as a practice of thinking rather than storage. Instead of treating notes as passive archives, the practice turns notes into atomic, concept-oriented expressions of insight that can be revised, linked, and recombined over time.
 
-The packet positions evergreen notes as a concrete method for growing a [[wiki/concepts/digital-garden]]: each note becomes living material that can be tended, connected, and refined. This strengthens [[wiki/synthesis/digital-garden-ethos]] by giving the garden metaphor a more precise unit of work: an evolving note written in the user's own words.
+The packet positions evergreen notes as a concrete method for growing a [[wiki/concepts/digital-garden]]: each note becomes living material that can be tended, connected, and refined. This strengthens [[wiki/synthesis/digital-garden-ethos]] by giving the garden metaphor a more precise unit of work: an evolving note written in the gardener's own words.
 
 ## Why It Matters
 
@@ -51,4 +51,5 @@ The same practice also carries risk. If every note must become polished, atomic,
 ## Sources
 
 - [[raw/sources/digital-garden-ethos]]
+
 
