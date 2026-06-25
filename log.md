@@ -16,3 +16,7 @@ Do not use this as the primary reading interface. Trusted knowledge should live 
 ## 2026-06-23
 
 - Initialized this public seed log. Replace this section with your own garden history as the seed grows.
+
+## 2026-06-25
+
+- Added [[skills/learning-garden-capture/SKILL]] as a public-safe agent skill for capturing reusable session insights into `learning/inbox/agent-captures/` without bypassing human-contact or promotion review.

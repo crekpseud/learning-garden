@@ -35,6 +35,16 @@ Do not promote anything into wiki/ until the human-contact gate and promotion re
 
 For a low-friction first run, ask the agent to walk you through [[learning/examples/digital-garden-seed/packet|Digital Garden Seed Example]] and then help create a real packet in a private copy of the garden.
 
+## Optional Session Capture Skill
+
+The seed includes a reusable agent skill for capturing insights while you work:
+
+- [[skills/learning-garden-capture/SKILL|Learning Garden Capture]]
+
+Use it when an agent notices a reusable pattern, domain lesson, architecture insight, debugging lesson, or protocol improvement during an AI-assisted session. The skill writes an approved packet export to `learning/inbox/agent-captures/` so you can review and normalize it later.
+
+It does not promote anything into `wiki/`; the human-contact gate and promotion review still apply.
+
 ## Core Idea
 
 ```text
@@ -74,6 +84,7 @@ Do not rely on branches, frontmatter, or `.gitignore` as the privacy boundary. K
 - `schema/` - packet anatomy, operations, prompts, templates, and validation conventions
 - `docs/adr/` - architectural decisions behind the protocol
 - `AGENTS.md` and `.github/` - portable agent instructions
+- `skills/` - optional reusable agent skills
 - `wiki/` - small starter wiki for the garden protocol itself
 - `learning/examples/` - synthetic examples showing the packet flow without private material
 
@@ -84,4 +95,3 @@ Do not rely on branches, frontmatter, or `.gitignore` as the privacy boundary. K
 - reading ledgers and personal context
 - work material or restricted knowledge
 - personal logs and unfinished drafts
-

@@ -18,3 +18,4 @@ If this repository is being used as a downstream work garden, never prepare expo
 
 When uncertain, ask for a review decision instead of applying protocol-changing edits.
 
+For reusable insight capture during a session, follow `skills/learning-garden-capture/SKILL.md`. Approved captures go to `learning/inbox/agent-captures/<slug>/packet-export.md`; they do not go directly into `wiki/`.

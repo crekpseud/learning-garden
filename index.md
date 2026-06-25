@@ -12,6 +12,7 @@ Public seed index for the Markdown learning garden.
 - [[log|Log]] - Append-only local process history scaffold.
 - [[docs/context/project-idea|Project Idea]] - Public overview of the learning garden vision.
 - [[docs/research/research-notes|Research Notes]] - Public-safe research notes for the seed.
+- [[skills/README|Agent Skills]] - Optional reusable agent skills for garden workflows.
 
 ## Starter Wiki
 
@@ -38,10 +39,12 @@ Public seed index for the Markdown learning garden.
 - [[learning/examples/digital-garden-seed/packet|Digital Garden Seed Example]] - A minimal synthetic packet.
 - [[learning/examples/notebooklm-copy-text/README|NotebookLM Copy-Text Example]] - Synthetic three-text setup for NotebookLM packet exports.
 
+## Agent Skills
+
+- [[skills/learning-garden-capture/SKILL|Learning Garden Capture]] - Capture reusable work-session or learning-session insights into `learning/inbox/` without promoting them into trusted wiki.
+
 ## Source Records
 
 - [[raw/sources/llm-wiki-pattern|LLM Wiki Pattern Source]]
 - [[raw/sources/digital-garden-ethos|A Brief History & Ethos of the Digital Garden]]
 - [[raw/assets/README|Raw Assets]]
-
-
